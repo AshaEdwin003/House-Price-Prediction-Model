@@ -1,0 +1,12 @@
+# Python
+*.pyc
+__pycache__/
+venv/
+.ipynb_checkpoints
+
+# Intermediate Data
+data/newDataset.csv
+data/housing[1].csv # Also ignore the old name in case it's in a different folder
+
+# Models and Preprocessors
+models/*.pkl
